@@ -7,6 +7,10 @@
 
 A premium cyberpunk cybersecurity awareness platform that teaches users how to identify phishing emails through safe mock examples, local rule-based analysis, quizzes, dashboard analytics, and IOC case tracking.
 
+## Live Demo
+
+[Open Phishing Awareness Simulator](https://sachineo.github.io/phishing-awareness-simulator/)
+
 ## Safety Disclaimer
 
 This project is for cybersecurity awareness and defensive training only. It does not send emails, collect credentials, create fake login pages, track victims, use tracking pixels, deliver payloads, or perform phishing. All samples are mock training data, and all analysis runs locally in the browser.
@@ -111,7 +115,6 @@ Risk mapping:
 - Add more mock industry-specific scenarios.
 - Add optional imported `.eml` text parsing for headers.
 - Add unit tests for analyzer rules.
-- Add GitHub Pages or Vercel live demo.
 - Add a screenshot or GIF demo for portfolio use.
 
 ## Author
